@@ -3452,6 +3452,7 @@ export function ProjectDetailsMonitoringSheet({
       {worksheetsProject && (
         <ProjectDetailSheetsModal
           project={worksheetsProject}
+          currentUser={currentUser}
           onClose={() => setWorksheetsProject(null)}
         />
       )}
